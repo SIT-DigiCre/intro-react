@@ -1,0 +1,50 @@
+/*!
+ * Marp glyzinieh theme.
+ *
+ * @theme glyzinieh
+ * @author glyzinieh
+ */
+
+@import 'newt';
+
+h2 {
+    color: var(--bg-main-color);
+    background-color: var(--text-headline-color);
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+}
+
+section.lead h2 {
+    color: var(--text-headline-color);
+    font-size: 2.5rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: var(--text-accent-color);
+}
+
+h4 {
+    font-weight: bold;
+}
+
+section.split {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+section.split>h2 {
+    grid-column: 1 / -1;
+}
+
+section.split>div {
+    width: 100%;
+}
+
+section.split img {
+    max-width: 100%;
+    height: auto;
+}
